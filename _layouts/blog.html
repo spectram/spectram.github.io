@@ -11,8 +11,8 @@ layout: default
       Thoughts are grouped into sections by each post's `categories:` front matter.
       Sections with no posts are hidden; any post outside these sections falls into "Other".
     {% endcomment %}
-    {% assign section_keys = "poetry,science,technology" | split: "," %}
-    {% assign section_names = "Poetry,Science,Technology" | split: "," %}
+    {% assign section_keys = "science,poetry,technology" | split: "," %}
+    {% assign section_names = "Science,Poetry,Technology" | split: "," %}
     {% assign posts_sorted = site.thoughts | sort: "date" | reverse %}
 
     {% assign others = "" | split: "" %}
