@@ -2,7 +2,7 @@
 permalink: /computing/
 title: Data, software and computing
 subtitle: >-
-  SKA-era HI science depends as much on moving, reducing, and modelling data as on the telescopes. I reduce my own interferometric data, run my own simulations, and have worked inside a national supercomputing centre.
+  SKA-era HI science depends as much on moving, reducing, and modelling data as on the telescopes. I reduce my own interferometric data, run my own simulations, and spent a summer at the Pawsey Supercomputing Centre working out how researchers should move data between storage and compute.
 img_path: images/telescopes/sriram_mkt_2022.jpg
 seo:
   metatitle: Data, software and computing | Sriram Sankar
@@ -82,6 +82,10 @@ Systems I have worked on:
   <li>Hyades</li>
   <li>Astro3</li>
 </ul>
+
+## How I run my projects
+
+I keep my research reproducible by default: pipelines and analysis code live in version control, and jobs run through SLURM on whichever HPC system holds the data. Across all my projects, I am building a knowledge graph that records where each project's data and code live, what has been run, what comes next, and which papers and literature it connects to. On top of that graph, I am preparing a self-hosted assistant, running locally, to automate the orchestration of work across projects: tracking progress, coordinating tasks between them, and answering questions from the record. How a dataset was reduced then stays with the project rather than in anyone's memory.
 
 ## Software
 

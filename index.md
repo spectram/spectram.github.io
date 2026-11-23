@@ -48,7 +48,7 @@ layout: page
   </div>
   <div class="sr-card">
     <h4>Resolved HI observations</h4>
-    <p>PI and technical lead of MeerRings on MeerKAT; HI kinematics and anomalous gas in interacting galaxies.</p>
+    <p>PI and technical lead of MeerRings on MeerKAT, with over 90 hours of telescope time won as PI; HI kinematics and anomalous gas in interacting galaxies.</p>
     <p><a href="/meerrings/">MeerRings</a></p>
   </div>
   <div class="sr-card">
@@ -89,7 +89,7 @@ Beyond research, I enjoy a range of activities such as: travelling; reading phil
 I have filled this website with some of the poems that I have written over the years and some images from my gallery. I have also added some of the projects that I was able to bequeath life to through hard work. In other words, I am committing a small part of myself to a GitHub repository.
 <div>
   <p class="read-more">
-    <a class="read-more-link" href="/thoughts">Click here to read some of my poetry<span class="icon-arrow-right" aria-hidden="true"></span></a>
+    <a class="read-more-link" href="/thoughts">Click here to read my poetry and other writing<span class="icon-arrow-right" aria-hidden="true"></span></a>
   </p>
 </div>
 > Thoughts think me, thought I   
