@@ -112,3 +112,9 @@ Tools I use day to day:
   <li>Python</li><li>Bash</li><li>C/C++</li><li>SLURM</li><li>Docker</li><li>Git</li>
   <li>CASA</li><li>CARTA</li><li>SoFiA-2</li><li>3D-Barolo</li><li>GIZMO</li><li>yt</li><li>Cloudy</li><li>Astropy</li>
 </ul>
+
+## GitHub activity
+
+My contributions over the past year, from my [GitHub profile](https://github.com/spectram):
+
+<p><a href="https://github.com/spectram"><img src="https://ghchart.rshah.org/1fa2ff/spectram" alt="Sriram Sankar's GitHub contribution calendar for the past year" loading="lazy" style="width: 100%; height: auto;"></a></p>
