@@ -35,8 +35,6 @@ seo:
 layout: page
 ---
 
-I am happy to hear from you about collaborations, HI and MeerKAT data, or my research.
-
 <div class="sr-cards">
   <div class="sr-card">
     <h4>Email</h4>
