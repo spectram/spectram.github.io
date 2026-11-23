@@ -31,20 +31,25 @@ highlights:
 
 papers:
   - key: sankar2026b
-    status: to-be-submitted
-    status_label: To be submitted to MNRAS (Oct 2026)
+    status: submitted
+    status_label: Submitted to MNRAS (Oct 2026)
     authors: <strong>S. Sankar</strong>, C. Power, B. Catinella, J. Stern
     title: "Bridging simulations and HI observations at the disc-CGM interface: forward-modelling anomalous gas in FIRE-2 galaxies"
     role: I selected the anomalous gas in the FIRE-2 galaxies, built the particle-tracked forward model and synthetic HI cubes, and led the analysis and writing.
   - key: sardar
-    status: to-be-submitted
-    status_label: To be submitted (2026)
+    status: submitted
+    status_label: Submitted to ApJ (Nov 2026)
     authors: S. Sardar, <strong>S. Sankar</strong>, A. Narayanan, K.M. Mogotsi, et al.
     title: "MeerRings I: First HI detection, kinematics, and interaction history of the Sacred Mushroom collisional ring galaxy"
     role: I am PI and technical lead of MeerRings and reduced all the data.
+  - key: attwater
+    status: submitted
+    status_label: Submitted to PASA (Nov 2026)
+    authors: A. Attwater, B. Catinella, L. Cortese, E. Lima da Cunha, T. Brown, D. Thilker, J. Kenney, <strong>S. Sankar</strong>, K. Spekkens, et al.
+    title: "MAUVE-MUSE: Evidence for ionised-gas transport towards the kinematically decoupled core of NGC 4698"
   - key: meerchoirs1
     status: to-be-submitted
-    status_label: To be submitted (2026)
+    status_label: To be submitted (early 2027)
     authors: <strong>S. Sankar</strong> et al.
     title: "MeerChoirs I: MeerKAT data reduction, group properties, and 3D tilted-ring models of the pre-merger group HIPASS J1403-06"
   - key: meerchoirs2

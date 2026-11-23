@@ -1,5 +1,16 @@
 # Talks and presentations rendered by talks.md (newest first).
 talks:
+  - date: Nov 2026
+    type: Talk
+    title: "Bridging simulations and HI observations at the disc-CGM interface"
+    event: "IAU Early-Career Members conference: Synergies between Observational and Theoretical Astronomy (virtual)"
+    event_url: https://sirrah.troja.mff.cuni.cz/~merc/iau_ecrwg_conference
+  - date: Oct 2026
+    type: Plenary talk
+    title: "Hot accretion onto spiral galaxies: the origin of extended and warped HI discs"
+    event: PHISCC 2026, 16th Pathfinder HI Science Coordination Committee workshop
+    event_url: https://phiscc2026.github.io
+    place: KIAA, Peking University, Beijing
   - date: Jul 2026
     type: Talk
     title: "Hot accretion onto spiral galaxies: the origin of extended and warped HI discs"

@@ -88,7 +88,7 @@ math: true
 </div>
 
 <div class="mr-status">
-  <strong>Status:</strong> observations are complete for all seven new targets, and all 66 hours of data are reduced with a modified processMeerKAT pipeline on ilifu in South Africa, an SKA Regional Centre prototype. Analysis is under way.
+  <strong>Status:</strong> observations are complete for all seven new targets, and all 66 hours of data are reduced with a modified processMeerKAT pipeline on ilifu in South Africa, an SKA Regional Centre prototype. The first paper, on the Sacred Mushroom ring galaxy, has been submitted (Sardar et al.); analysis of the rest of the sample is under way.
 </div>
 
 ## Why collisional ring galaxies?

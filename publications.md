@@ -2,7 +2,7 @@
 permalink: /publications/
 title: Publications & Talks
 subtitle: >-
-  Papers and talks on gas accretion, resolved HI, and the multiphase gas around galaxies, from analytic theory and hydrodynamic simulations to MeerKAT, ASKAP, HST, and Keck data.
+  Papers and talks on gas accretion, resolved HI, and the multiphase gas around galaxies, from analytic theory and hydrodynamic simulations to multi-wavelength spectroscopic observations.
 img_path: images/pub+cv-bg.jpg
 seo:
   metatitle: Publications & Talks | Sriram Sankar
