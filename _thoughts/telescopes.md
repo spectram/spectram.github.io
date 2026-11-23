@@ -7,7 +7,7 @@ date: '2023-08-31'
 thumb_img_path: images/telescopes/sriram_mkt_2022.jpg
 thumb_img_alt: Sriram in front of the MeerKAT telescope in July 2022
 content_img_path: images/pub+cv-bg.jpg
-categories: photos
+categories: science
 seo:
   metatitle: Astronomer & Telescopes | Sriram Sankar
   description: BREAKING NEWS! Astronomer pictured next to telescopes.
