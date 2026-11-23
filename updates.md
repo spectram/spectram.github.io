@@ -18,6 +18,18 @@ layout: page
 ---
 #### 2026
 
+**Nov 2026**: Started project_mother, a knowledge graph and running record of all my research projects, and Jarvis, a self-hosted assistant that will learn from that record and help orchestrate work across projects.
+
+**19 Nov 2026**: Talk "Bridging simulations and HI observations at the disc-CGM interface" at the [IAU Early-Career Members conference](https://sirrah.troja.mff.cuni.cz/~merc/iau_ecrwg_conference) *Synergies between Observational and Theoretical Astronomy: Results, Challenges and Future Prospects* (virtual).
+
+**Nov 2026**: Submitted to ApJ: Sardar, **Sankar**, Narayanan, Mogotsi et al. "MeerRings I: First HI detection, kinematics, and interaction history of the Sacred Mushroom collisional ring galaxy".
+
+**Nov 2026**: Submitted to PASA: Attwater, Catinella, Cortese, Lima da Cunha, Brown, Thilker, Kenney, **Sankar**, Spekkens et al. "MAUVE-MUSE: Evidence for ionised-gas transport towards the kinematically decoupled core of NGC 4698".
+
+**Oct 2026**: Plenary talk "Hot accretion onto spiral galaxies: the origin of extended and warped HI discs" at [PHISCC 2026](https://phiscc2026.github.io) (16th Pathfinder HI Science Coordination Committee workshop), KIAA, Peking University, Beijing.
+
+**Oct 2026**: Submitted to MNRAS: **Sankar**, Power, Catinella & Stern. "Bridging simulations and HI observations at the disc-CGM interface: forward-modelling anomalous gas in FIRE-2 galaxies" (Sankar+2026b).
+
 **Sep 2026**: Guimarães Silva, Grossi, Gonçalves, Corbelli, Catinella, Deg, Holwerda, Ianjamasimanana, Leahy, Mancera Piña, **Sankar**, Spekkens, ur Rahman, Westmeier & Wong. "[WALLABY Pilot Survey: Blinded by the Light – Discovery of a Fourth Member in the ESO 179-013 System](https://doi.org/10.3847/1538-4357/ae89b7)". *ApJ* 1008(2), 235.
 
 **13 to 17 Jul 2026**: Talk "Hot accretion onto spiral galaxies: the origin of extended and warped HI discs" at [The Many Scales Of Galaxy Environments](https://astro.dur.ac.uk/ascona/), Ascona, Switzerland.
