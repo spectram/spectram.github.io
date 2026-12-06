@@ -43,14 +43,14 @@ math: true
 .mr-hero img { width: 100%; max-width: 440px; height: auto; }
 .mr-hero p { color: #e8eef5; font-size: 1.05em; max-width: 36em; margin: 1.2em auto 0; line-height: 1.6; text-align: center; }
 .mr-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1em; margin: 0 0 2.2em; }
-.mr-stat { border: 1px solid #e3e3e3; border-top: 4px solid #1fa2ff; border-radius: 8px; padding: 1em 1.1em; background: #fafafa; }
-.mr-stat .num { display: block; font-size: 2em; font-weight: bold; color: #1fa2ff; line-height: 1.1; }
-.mr-stat .lbl { display: block; font-size: 0.9em; color: #555; margin-top: 0.35em; line-height: 1.4; text-align: left; }
-.mr-status { border-left: 4px solid #24b466; background: #f2fbf6; padding: 1em 1.3em; border-radius: 0 8px 8px 0; margin: 0 0 2.2em; }
-.mr-status strong { color: #1b8a4e; }
+.mr-stat { border: 1px solid var(--sr-border); border-top: 4px solid var(--accent-blue); border-radius: 8px; padding: 1em 1.1em; background: var(--soft-bg); }
+.mr-stat .num { display: block; font-size: 2em; font-weight: bold; color: var(--accent-blue); line-height: 1.1; }
+.mr-stat .lbl { display: block; font-size: 0.9em; color: var(--text-mid); margin-top: 0.35em; line-height: 1.4; text-align: left; }
+.mr-status { border-left: 4px solid var(--accent-green); background: var(--green-tint); padding: 1em 1.3em; border-radius: 0 8px 8px 0; margin: 0 0 2.2em; }
+.mr-status strong { color: var(--green-strong); }
 .mr-figure { background: #000; border-radius: 12px; padding: 0.8em; margin: 1.5em 0 0.6em; }
 .mr-figure img { width: 100%; height: auto; display: block; }
-.mr-caption { font-size: 0.9em; color: #666; text-align: center; margin: 0 0 2em; }
+.mr-caption { font-size: 0.9em; color: var(--sr-muted); text-align: center; margin: 0 0 2em; }
 /* Goal cards: 1 column, then 2 (last card full width), then 3 + 2 on wide content areas. */
 .mr-goals-wrap { container-type: inline-size; }
 .mr-goals { display: grid; grid-template-columns: 1fr; gap: 1.1em; margin: 1em 0 2.2em; }
@@ -63,16 +63,16 @@ math: true
   .mr-goal { grid-column: span 2; }
   .mr-goal:nth-child(n+4), .mr-goal:last-child:nth-child(odd) { grid-column: span 3; }
 }
-.mr-goal { border: 1px solid #e3e3e3; border-radius: 10px; padding: 1.1em 1.2em; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
-.mr-goal h4 { margin: 0 0 0.5em; font-size: 1.05em; color: #333; }
-.mr-goal h4 span { color: #1fa2ff; margin-right: 0.35em; }
+.mr-goal { border: 1px solid var(--sr-border); border-radius: 10px; padding: 1.1em 1.2em; background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.mr-goal h4 { margin: 0 0 0.5em; font-size: 1.05em; color: var(--text-strong); }
+.mr-goal h4 span { color: var(--accent-blue); margin-right: 0.35em; }
 .mr-goal p { margin: 0; font-size: 0.95em; line-height: 1.55; text-align: left; }
 .mr-team { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0.7em; margin: 1em 0 0.6em; }
-.mr-member { border: 1px solid #e3e3e3; border-radius: 8px; padding: 0.7em 0.9em; }
-.mr-member .name { display: block; font-weight: bold; color: #333; }
-.mr-member .aff { display: block; font-size: 0.88em; color: #666; }
-.mr-member.lead { border-color: #1fa2ff; background: #f3faff; }
-.mr-note { font-size: 0.9em; color: #666; }
+.mr-member { border: 1px solid var(--sr-border); border-radius: 8px; padding: 0.7em 0.9em; }
+.mr-member .name { display: block; font-weight: bold; color: var(--text-strong); }
+.mr-member .aff { display: block; font-size: 0.88em; color: var(--sr-muted); }
+.mr-member.lead { border-color: var(--accent-blue); background: var(--accent-tint); }
+.mr-note { font-size: 0.9em; color: var(--sr-muted); }
 </style>
 
 <div class="mr-hero">

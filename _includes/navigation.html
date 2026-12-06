@@ -34,6 +34,11 @@
         </a>
         {% endif %}
         {% endfor %}
+        <button type="button" id="theme-toggle" class="button-circle theme-toggle" aria-label="Colour theme: system">
+        <span class="theme-icon theme-icon-auto" aria-hidden="true">{% include icon.html icon="auto" %}</span>
+        <span class="theme-icon theme-icon-light" aria-hidden="true">{% include icon.html icon="sun" %}</span>
+        <span class="theme-icon theme-icon-dark" aria-hidden="true">{% include icon.html icon="moon" %}</span>
+      </button>
       </div><!-- .social-links -->
       {% endif %}
 
