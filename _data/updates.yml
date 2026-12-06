@@ -1,258 +1,320 @@
 # Career updates, newest first (page order). Generated once by scripts/updates_to_yaml.rb.
 # date: ISO for sorting; date_label: as displayed; year: the group heading;
+# type: talk | paper | proposal | student | career (colours the card; set by hand after the conversion);
 # text: Markdown; highlight: shown as a heading (milestone); rule: draw a rule above the year group.
 - date: "2026-11"
   date_label: "Nov 2026"
   year: "2026"
+  type: career
   text: "Started project_mother, a knowledge graph and running record of all my research projects, and Jarvis, a self-hosted assistant that will learn from that record and help orchestrate work across projects."
 - date: "2026-11-19"
   date_label: "19 Nov 2026"
   year: "2026"
+  type: talk
   text: "Talk \"Bridging simulations and HI observations at the disc-CGM interface\" at the [IAU Early-Career Members conference](https://sirrah.troja.mff.cuni.cz/~merc/iau_ecrwg_conference) *Synergies between Observational and Theoretical Astronomy: Results, Challenges and Future Prospects* (virtual)."
 - date: "2026-11"
   date_label: "Nov 2026"
   year: "2026"
+  type: paper
   text: "Submitted to ApJ: Sardar, **Sankar**, Narayanan, Mogotsi et al. \"MeerRings I: First HI detection, kinematics, and interaction history of the Sacred Mushroom collisional ring galaxy\"."
 - date: "2026-11"
   date_label: "Nov 2026"
   year: "2026"
+  type: paper
   text: "Submitted to PASA: Attwater, Catinella, Cortese, Lima da Cunha, Brown, Thilker, Kenney, **Sankar**, Spekkens et al. \"MAUVE-MUSE: Evidence for ionised-gas transport towards the kinematically decoupled core of NGC 4698\"."
 - date: "2026-10"
   date_label: "Oct 2026"
   year: "2026"
+  type: talk
   text: "Plenary talk \"Hot accretion onto spiral galaxies: the origin of extended and warped HI discs\" at [PHISCC 2026](https://phiscc2026.github.io) (16th Pathfinder HI Science Coordination Committee workshop), KIAA, Peking University, Beijing."
 - date: "2026-10"
   date_label: "Oct 2026"
   year: "2026"
+  type: paper
   text: "Submitted to MNRAS: **Sankar**, Power, Catinella & Stern. \"Bridging simulations and HI observations at the disc-CGM interface: forward-modelling anomalous gas in FIRE-2 galaxies\" (Sankar+2026b)."
 - date: "2026-09"
   date_label: "Sep 2026"
   year: "2026"
+  type: paper
   text: "Guimarães Silva, Grossi, Gonçalves, Corbelli, Catinella, Deg, Holwerda, Ianjamasimanana, Leahy, Mancera Piña, **Sankar**, Spekkens, ur Rahman, Westmeier & Wong. \"[WALLABY Pilot Survey: Blinded by the Light – Discovery of a Fourth Member in the ESO 179-013 System](https://doi.org/10.3847/1538-4357/ae89b7)\". *ApJ* 1008(2), 235."
 - date: "2026-07-13"
   date_label: "13 to 17 Jul 2026"
   year: "2026"
+  type: talk
   text: "Talk \"Hot accretion onto spiral galaxies: the origin of extended and warped HI discs\" at [The Many Scales Of Galaxy Environments](https://astro.dur.ac.uk/ascona/), Ascona, Switzerland."
 - date: "2026-07"
   date_label: "Jul 2026"
   year: "2026"
+  type: student
   text: "Raghav starts his MSc. project"
 - date: "2026-07"
   date_label: "Jul 2026"
   year: "2026"
+  type: proposal
   text: "Co-I on MeerKAT open-time proposal MKT-26212 \"MeerIDIAN – Mapping the HI Disk–CGM Transition in Nearby Galaxies\" (PI: E. de Blok; four 400 h observations, 1600 h total). Submitted."
 - date: "2026-06-02"
   date_label: "2 Jun 2026"
   year: "2026"
+  type: paper
   text: "\"[Hot accretion onto spiral galaxies: the origin of extended and warped HI discs](https://doi.org/10.1093/mnras/stag1059)\" (Sankar+2026a) accepted and published online."
 - date: "2026-05"
   date_label: "May 2026"
   year: "2026"
+  type: student
   text: "Niladri completes his MSc. project with 88%"
 - date: "2026-04-09"
   date_label: "9 Apr 2026"
   year: "2026"
+  type: talk
   text: "Talk \"Hot accretion onto spiral galaxies: the origin of extended and warped HI discs\" at the SKA Science Meeting, ICRAR, Perth."
 - date: "2026-03-06"
   date_label: "6 Mar 2026"
   year: "2026"
+  type: career
   text: "Completed 2nd-year PhD milestone"
 - date: "2026-02"
   date_label: "Feb 2026"
   year: "2026"
+  type: paper
   text: "Cortese, Watts, Sun, **Sankar**, Catinella, Brown, Boselli, Jáchym, Kolcu, Thater, van de Sande & Villanueva. \"[MAUVE: Cold neutral gas in the outflow of NGC 4383 and evidence for a fountain flow](https://doi.org/10.1017/pasa.2026.10159)\". *PASA* 43, e034."
 - date: "2026-02"
   date_label: "Feb 2026"
   year: "2026"
+  type: career
   text: "Pawsey Summer Internship completed (supervisors G. Orange & L. Edwards): benchmarked AWS CLI, s5cmd, rclone and Globus for Setonix–Acacia data transfers; [presented a poster at the virtual showcase](https://www.youtube.com/watch?v=NMZY2zVEdrI)."
 - date: "2026-01"
   date_label: "Jan 2026"
   year: "2026"
+  type: career
   text: "Became an ICRAR Student Representative and host of the ICRAR Computational Theory Group."
 - date: "2026-01"
   date_label: "Jan 2026"
   year: "2026"
+  type: student
   text: "Suvajit starts his PhD at IIST"
 - date: "2025-11-24"
   date_label: "24 Nov 2025"
   year: "2025"
+  type: career
   text: "Pawsey Summer Internship starts"
 - date: "2025-05"
   date_label: "May 2025"
   year: "2025"
+  type: student
   text: "Suvajit completes his MSc. project with an 'S' grade"
 - date: "2025-05"
   date_label: "May 2025"
   year: "2025"
+  type: career
   text: "All MeerRings datasets reduced with custom modified processMeerKAT pipeline (17 tracks, 66 hours)."
 - date: "2025-03-04"
   date_label: "4 Mar 2025"
   year: "2025"
+  type: career
   text: "Completed 1st-year PhD milestone - Confirmation of candidature."
 - date: "2024-11-12"
   date_label: "12 Nov 2024"
   year: "2024"
+  type: proposal
   highlight: true
   text: "MeerKAT open-time proposal \"The first multiphase study of star-formation driven outflows below the star-forming main sequence\" gets allocated 15 hours at priority A."
 - date: "2024-10"
   date_label: "Oct 2024"
   year: "2024"
+  type: proposal
   text: "SALT proposal led by Zara to characterise optical lines in AM0144−585 CRG gets allocated 11.34 hours P1 time."
 - date: "2024-10-17"
   date_label: "17 Oct 2024"
   year: "2024"
+  type: student
   text: "Maneesha completes her MSc. project"
 - date: "2024-09-04"
   date_label: "4 Sep 2024"
   year: "2024"
+  type: career
   text: "Completed 6-month PhD milestone - Research Proposal."
 - date: "2024-06"
   date_label: "Jun 2024"
   year: "2024"
+  type: student
   text: "Suvajit starts his MSc. project"
 - date: "2024-06-26"
   date_label: "26 Jun 2024"
   year: "2024"
+  type: talk
   text: "Talk \"Tracing anomalous gas across phases, galaxies, and environments\" at the Astronomical Society of Australia (ASA) Hub Day."
 - date: "2024-06-02"
   date_label: "2 to 7 Jun 2024"
   year: "2024"
+  type: talk
   text: "Presented at the final ASTRO3D Science Legacy Meeting in Sydney."
 - date: "2024-05-25"
   date_label: "25 May 2024"
   year: "2024"
+  type: student
   text: "Archie completes her BSc. project with a perfect score"
 - date: "2024-05"
   date_label: "May 2024"
   year: "2024"
+  type: career
   text: "MeerRings observations completed (7 targets, 15 tracks, 55 hours)."
 - date: "2024-02-22"
   date_label: "22 Feb 2024"
   year: "2024"
+  type: career
   highlight: true
   text: "Moved to Perth and joined ICRAR/UWA as an ASTRO3D PhD Student."
 - date: "2024-01"
   date_label: "Jan 2024"
   year: "2024"
+  type: student
   text: "Maneesha starts her MSc. project"
 - date: "2024-01"
   date_label: "Jan 2024"
   year: "2024"
+  type: student
   text: "Archie starts her BSc. project"
 - date: "2023-11"
   date_label: "Nov 2023"
   year: "2023"
+  type: career
   rule: true
   text: "MeerRings observations begin."
 - date: "2023-09-11"
   date_label: "11 Sep 2023"
   year: "2023"
+  type: proposal
   highlight: true
   text: "MeerKAT open-time campaign \"MeerRings\" gets allocated 50 hours at priority B1."
 - date: "2023-07-25"
   date_label: "25 Jul to 11 Sep 2023"
   year: "2023"
+  type: career
   text: "Visited Tel Aviv University to work on a research project with Dr. Jonathan Stern."
 - date: "2023-07"
   date_label: "Jul 2023"
   year: "2023"
+  type: talk
   text: "Colloquium \"Anomalous gas safari: insights from MeerKAT's view of galaxy interactions\" at SAAO."
 - date: "2023-06-09"
   date_label: "09 Jun 2023"
   year: "2023"
+  type: career
   highlight: true
   text: "Submitted MSc. Thesis."
 - date: "2023-03-27"
   date_label: "27 to 31 Mar 2023"
   year: "2023"
+  type: talk
   text: "Presented at the [meeting of the SKA Pathfinder HI Survey Coordination Committee (PHISCC 2023))](https://www.astro.rug.nl/~phiscc2023/index.php) in Cape Town."
 - date: "2022-09"
   date_label: "Sep 2022"
   year: "2022"
+  type: talk
   rule: true
   text: "Lunch talk \"Neutral gas kinematics of interacting galaxies in two groups\" at the Kapteyn Institute, Groningen."
 - date: "2022-09-19"
   date_label: "19 to 23 Sep 2022"
   year: "2022"
+  type: career
   text: "Attended the [Ninth European Radio Interferometry School (ERIS 2022)](https://www.jive.eu/eris2022/index.php) at ASTRON & JIVE in the Netherlands."
 - date: "2022-09-12"
   date_label: "12 to 16 Sep 2022"
   year: "2022"
+  type: talk
   text: "Presented at the [What Matter(s) Around Galaxies (WMAG 2022)](https://sites.google.com/unimib.it/gas2022/home) conference in the Alps, Italy"
 - date: "2022-07-04"
   date_label: "4 to 8 Jul 2022"
   year: "2022"
+  type: career
   text: "Won the best MSc oral presentation prize in the Astrophysics track at the [Annual Conference of the South African Institute of Physics (SAIP).](https://events.saip.org.za/event/225/overview)"
 - date: "2022"
   date_label: "2022"
   year: "2022"
+  type: proposal
   text: "Co-I on the MeerChoirs MeerKAT open-time program (50 h, 8 galaxy groups)."
 - date: "2022-03-29"
   date_label: "29 Mar to 1 Apr 2022"
   year: "2022"
+  type: career
   text: "Participated in 4-day [virtual workshop by STScI](https://www.stsci.edu/contents/events/stsci/2022/march/large-volume-spectroscopic-analyses-of-agn-and-star-forming-galaxies-in-the-era-of-jwst) that introduced the functionalities of various open-source spectroscopic analysis tools."
 - date: "2022-03-14"
   date_label: "14 to 18 Mar 2022"
   year: "2022"
+  type: talk
   text: "[Short presentation](https://scixplorer.org/abs/2022afas.confE..64S/abstract) as part of the African Astronomical Society (AfAS) [annual conference](https://www.africanastronomicalsociety.org/afas2022-ga/)."
 - date: "2022-01-05"
   date_label: "05 Jan 2022"
   year: "2022"
+  type: paper
   text: "Probing the physicochemical properties of the Leo Ring and the Leo I group. [Sameer et al. 2022](https://scixplorer.org/abs/2022MNRAS.510.5796S/abstract) accepted for publication in MNRAS. (5th Author)"
 - date: "2021-11-30"
   date_label: "30 Nov 2021"
   year: "2021"
+  type: paper
   rule: true
   text: "Contributed to an Astronomers for Earth (A4E) article in Communicating Astronomy with the Public Journal as an [nth author](https://scixplorer.org/abs/2021CAPJ...30...28F/abstract)."
 - date: "2021-09-17"
   date_label: "17 Sep 2021"
   year: "2021"
+  type: proposal
   highlight: true
   text: "Allocated ~ 21.4 hours P1 time on SALT"
 - date: "2021-06-28"
   date_label: "28 Jun to 2 Jul 2021"
   year: "2021"
+  type: career
   text: "Participated in the week-long virtual African Radio Interferometry Winter School ([ARIWS](https://www.sarao.ac.za/african-radio-interferometry-winter-school/)) by SARAO."
 - date: "2021-06-07"
   date_label: "7 to 18 Jun 2021"
   year: "2021"
+  type: career
   text: "Participated in the week-long virtual summer school on project development and data science for astrophysical research by [ESCAPE](https://escape2020.github.io/school2021/)"
 - date: "2021-03-24"
   date_label: "24 Mar 2021"
   year: "2021"
+  type: career
   text: "Moved to Cape Town and joined SAAO & UCT"
 - date: "2021-01-11"
   date_label: "11 Jan to 5 Mar 2021"
   year: "2021"
+  type: career
   text: "Participated in the KITP virtual workshop on the [Fundamentals of Gaseous Halos](https://www.kitp.ucsb.edu/activities/halo21)"
 - date: "2020-09-16"
   date_label: "16 Sep 2020"
   year: "2020"
+  type: career
   highlight: true
   rule: true
   text: "Awarded the SALT-SAAO MSc Prize Scholarship 2021"
 - date: "2020-08-21"
   date_label: "21 Aug 2020"
   year: "2020"
+  type: paper
   text: "Physical conditions of five OVI absorption systems towards PG 1522+101. [Sankar et al. 2020](https://scixplorer.org/abs/2020MNRAS.498.4864S/abstract) accepted for publication in MNRAS."
 - date: "2020-01-14"
   date_label: "14 Jan 2020"
   year: "2020"
+  type: paper
   text: "Solar Metalicity gas in the extended halo of a galaxy at z ~ 0.12. [Pradeep, Sankar, et al. (2020)](https://scixplorer.org/abs/2020MNRAS.493..250P/abstract) accepted for publication in MNRAS."
 - date: "2019-04-26"
   date_label: "26 Apr to 2 Jun 2019"
   year: "2019 - 2018"
+  type: career
   rule: true
   text: "Visited IUCAA, Pune to work with Prof. Srianand Raghunathan."
 - date: "2019-02-06"
   date_label: "06 Feb 2019"
   year: "2019 - 2018"
+  type: career
   text: "Started working on QSO absorption line research projects with Prof. Anand Narayanan."
 - date: "2018-11-01"
   date_label: "01 Nov 2018"
   year: "2019 - 2018"
+  type: career
   text: "Started unofficially auditing astronomy lectures at IIST, Trivandrum. (the journey begins)"
 - date: "2017"
   date_label: "2017 - 2018"
   year: "2019 - 2018"
+  type: career
   text: "Undergraduate leadership at FISAT: organised TEDxFISAT (Feb–Oct 2018), founding captain of MECHFISAT (department website and portfolio project), chairman of the ASME FISAT student section."
