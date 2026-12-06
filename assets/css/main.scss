@@ -30,6 +30,11 @@ $palette: (
   --meta:         #{_palette(meta)};
   --border:       #{_palette(border)};
   --bg:           #{_palette(bg)};
+  --header-bg:    #{_palette(secondary)};
+  --header-rule:  #{_palette(primary)};
+  --header-muted: #{_palette(border)};
+  --btn-bg:       #{_palette(secondary)};
+  --btn-bg-hover: #{_palette(primary)};
   --accent:       #{_palette(accent)};
   --accent-blue:  #{_palette(accent-blue)};
   --accent-green: #{_palette(accent-green)};
@@ -45,6 +50,8 @@ $palette: (
   --text-mid:     #555;
   --accent-strong: #0b6fb3;
   --accent-tint:  #f3faff;
+  --green-tint:   #f2fbf6;
+  --green-strong: #1b8a4e;
   --sr-border:    #e3e3e3;
   --sr-muted:     #666;
   --feed-bg:      #001628;
@@ -59,7 +66,39 @@ $palette: (
   --share-reddit: #ff5700;       --share-reddit-hover: #e54e00;
   --share-email: #444444;        --share-email-hover: #363636;
   --share-whatsapp: #25d366;
+
+  color-scheme: light;
 }
+
+// Dark values: same hues, dark surfaces. Text pairs are checked at >= 4.5:1
+// (see the PR); the header and share buttons keep their colours.
+@mixin dark-tokens {
+  color-scheme: dark;
+  --primary:      #c3c8cf;
+  --secondary:    #eceef1;
+  --meta:         #9ca3ac;
+  --border:       #3b4149;
+  --bg:           #23272d;
+  --header-bg:    #0e1013;
+  --btn-bg:       #2f353d;
+  --btn-bg-hover: #444c57;
+  --page-bg:      #15181c;
+  --surface:      #1e2227;
+  --soft-bg:      #1e2227;
+  --highlight:    #5c5200;
+  --text-strong:  #e6e9ed;
+  --text-mid:     #c3c8cf;
+  --accent-strong: #86c9f7;
+  --accent-tint:  #12293a;
+  --green-tint:   #11291c;
+  --green-strong: #5fd394;
+  --sr-border:    #3b4149;
+  --sr-muted:     #9ca3ac;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { @include dark-tokens; }
+}
+:root[data-theme="dark"] { @include dark-tokens; }
 
 @import "imports/reset";
 @import "imports/general";
@@ -73,3 +112,4 @@ $palette: (
 @import "imports/banner";
 @import "imports/grid_feed";
 @import "imports/components";
+@import "imports/theme-toggle";

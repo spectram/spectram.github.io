@@ -2,7 +2,7 @@
  * Site Header
  */
 .site-header {
-  background: var(--secondary);
+  background: var(--header-bg);
   color: var(--on-dark);
   position: relative;
 }
@@ -72,7 +72,7 @@
 }
 
 .menu {
-  border-bottom: 1px dashed var(--primary);
+  border-bottom: 1px dashed var(--header-rule);
   font-weight: bold;
   line-height: 1.5;
   list-style: none;
@@ -81,7 +81,7 @@
 }
 
 .menu-item {
-  border-top: 1px dashed var(--primary);
+  border-top: 1px dashed var(--header-rule);
   padding: 0.5em 0;
 
   a {
@@ -93,7 +93,7 @@
 
 .menu-item a:hover,
 .current-menu-item a {
-  color: var(--border);
+  color: var(--header-muted);
 }
 
 .social-links {
@@ -116,7 +116,7 @@
       border: 0;
 
       &:hover {
-        color: var(--border);
+        color: var(--header-muted);
       }
     }
   }
@@ -241,7 +241,7 @@
 
 @media only screen and (max-width: 800px) {
   .site-navigation {
-    background: var(--secondary);
+    background: var(--header-bg);
     box-sizing: border-box;
     height: 100vh;
     -webkit-overflow-scrolling: touch;

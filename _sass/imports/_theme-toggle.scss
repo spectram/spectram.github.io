@@ -1,0 +1,49 @@
+/**
+ * Theme toggle (system / light / dark) and dark-mode touch-ups.
+ * Token values live in assets/css/main.scss.
+ */
+.theme-toggle {
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  margin: 0 5% 0.5em 0;
+  color: inherit;
+
+  &:hover,
+  &:focus,
+  &:active {
+    background: transparent;
+    border-color: var(--accent);
+    color: inherit;
+  }
+
+  .icon { fill: currentColor; height: 1.1em; width: 1.1em; }
+  .theme-icon { display: none; }
+}
+
+// Show the icon for the current choice: auto (no attribute), light, dark.
+.theme-toggle .theme-icon-auto { display: inline-flex; }
+:root[data-theme="light"] .theme-toggle .theme-icon-auto,
+:root[data-theme="dark"] .theme-toggle .theme-icon-auto { display: none; }
+:root[data-theme="light"] .theme-toggle .theme-icon-light { display: inline-flex; }
+:root[data-theme="dark"] .theme-toggle .theme-icon-dark { display: inline-flex; }
+
+// Dark-only touch-ups: light frame for figures and logos drawn on white,
+// dimmed light-only embeds.
+@mixin dark-touchups {
+  .post-content img[src*="/images/sci/"],
+  .post-content img[src*="ghchart.rshah.org"] {
+    background: #fff;
+    border-radius: 4px;
+    padding: 4px;
+    box-sizing: border-box;
+  }
+  .post-content img[src*="ghchart.rshah.org"] { filter: brightness(0.9); }
+  // Already on a black panel (MeerRings): no extra frame.
+  .post-content .mr-hero img,
+  .post-content .mr-figure img { background: none; border-radius: 0; padding: 0; }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { @include dark-touchups; }
+}
+:root[data-theme="dark"] { @include dark-touchups; }
