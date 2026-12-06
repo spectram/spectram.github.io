@@ -1,0 +1,206 @@
+/**
+ * Updates timeline: a central line, year markers, and entries as speech-bubble
+ * cards that alternate left/right (one column, line on the left, on narrow screens).
+ * Colours come from the custom properties in main.scss, so dark mode just works.
+ */
+$tl-line: 3px;
+$tl-gap: 2.2rem;    // space between the line and a card
+$tl-dot: 14px;
+
+// One colour per kind of update. Proposals share the career colour.
+.timeline,
+.tl-legend {
+  --tl-paper: #1fa2ff;
+  --tl-talk: #24b466;
+  --tl-student: #f45a4e;
+  --tl-career: #ffd300;
+}
+// Slightly lighter on dark backgrounds so edges and fills stay visible.
+@mixin tl-dark {
+  --tl-paper: #4db6ff;
+  --tl-talk: #3fcf85;
+  --tl-student: #ff8076;
+  --tl-career: #ffd300;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .timeline,
+  :root:not([data-theme="light"]) .tl-legend { @include tl-dark; }
+}
+:root[data-theme="dark"] .timeline,
+:root[data-theme="dark"] .tl-legend { @include tl-dark; }
+
+.tl-paper   { --tl-c: var(--tl-paper); }
+.tl-talk    { --tl-c: var(--tl-talk); }
+.tl-student { --tl-c: var(--tl-student); }
+.tl-career,
+.tl-proposal { --tl-c: var(--tl-career); }
+
+.tl-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+
+  li:before {
+    background: var(--tl-c);
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    height: 0.8em;
+    margin-right: 0.45em;
+    width: 0.8em;
+  }
+}
+
+.timeline {
+  margin: 2rem 0 1rem;
+  position: relative;
+
+  // the central line
+  &:before {
+    background: var(--border);
+    bottom: 0;
+    content: "";
+    left: 50%;
+    margin-left: -($tl-line * 0.5);
+    position: absolute;
+    top: 0;
+    width: $tl-line;
+  }
+}
+
+.tl-year { position: relative; }
+
+.tl-year-title {
+  margin: 2.5rem 0 1.5rem;
+  position: relative;
+  text-align: center;
+
+  span {
+    background: var(--accent);
+    border-radius: 999px;
+    box-shadow: 0 0 0 6px var(--page-bg);
+    color: var(--on-accent);
+    display: inline-block;
+    font-size: 1.1rem;
+    line-height: 1;
+    padding: 0.5em 1.1em;
+  }
+}
+
+.tl-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tl-item {
+  box-sizing: border-box;
+  margin: 0 0 1.6rem;
+  position: relative;
+  width: 50%;
+
+  // the dot on the line, level with the card's first line
+  &:before {
+    background: var(--tl-c, var(--accent));
+    border: 3px solid var(--page-bg);
+    border-radius: 50%;
+    box-sizing: border-box;
+    content: "";
+    height: $tl-dot + 6px;
+    position: absolute;
+    top: 0.9rem;
+    width: $tl-dot + 6px;
+  }
+
+  // odd: left of the line; even: right of it
+  &:nth-child(odd) {
+    padding-right: $tl-gap;
+    &:before { right: -($tl-dot + 6px) * 0.5; }
+  }
+  &:nth-child(even) {
+    margin-left: 50%;
+    padding-left: $tl-gap;
+    &:before { left: -($tl-dot + 6px) * 0.5; }
+  }
+}
+
+.tl-card {
+  --tl-fill: color-mix(in srgb, var(--tl-c, transparent) 9%, var(--soft-bg));
+  --tl-edge: color-mix(in srgb, var(--tl-c, var(--border)) 55%, var(--border));
+  background: var(--tl-fill);
+  border: 1px solid var(--tl-edge);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  padding: 0.8em 1em;
+  position: relative;
+
+  // the pointer towards the line
+  &:before,
+  &:after {
+    border: solid transparent;
+    content: "";
+    position: absolute;
+    top: 0.95rem;
+  }
+  // :before draws the border colour, :after the fill, 1px inset
+  &:before { border-width: 9px; }
+  &:after  { border-width: 8px; }
+}
+.tl-item:nth-child(odd) .tl-card {
+  &:before { border-left-color: var(--tl-edge); left: 100%; }
+  &:after  { border-left-color: var(--tl-fill); left: 100%; margin-left: -1px; top: calc(0.95rem + 1px); }
+}
+.tl-item:nth-child(even) .tl-card {
+  &:before { border-right-color: var(--tl-edge); right: 100%; }
+  &:after  { border-right-color: var(--tl-fill); right: 100%; margin-right: -1px; top: calc(0.95rem + 1px); }
+}
+
+.tl-date {
+  color: var(--sr-muted);
+  display: block;
+  font-size: 0.85em;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.2em;
+  text-transform: uppercase;
+}
+
+.tl-text { overflow-wrap: anywhere; }
+
+// milestones: full-strength edge in the type colour
+.tl-item--highlight .tl-card { --tl-edge: var(--tl-c, var(--accent)); }
+
+@media only screen and (max-width: 700px) {
+  .timeline:before { left: 12px; margin-left: 0; }
+
+  .tl-year-title { text-align: left; padding-left: 0; span { margin-left: 0; } }
+
+  .tl-item,
+  .tl-item:nth-child(odd),
+  .tl-item:nth-child(even) {
+    margin-left: 0;
+    padding: 0 0 0 2.4rem;
+    width: 100%;
+
+    &:before { left: 12px - ($tl-dot + 6px) * 0.5 + $tl-line * 0.5 - 0.5px; right: auto; }
+  }
+
+  // all pointers face left
+  .tl-item:nth-child(odd) .tl-card:before,
+  .tl-item:nth-child(even) .tl-card:before {
+    border-left-color: transparent;
+    border-right-color: var(--tl-edge);
+    left: auto; right: 100%;
+  }
+  .tl-item:nth-child(odd) .tl-card:after,
+  .tl-item:nth-child(even) .tl-card:after {
+    border-left-color: transparent;
+    border-right-color: var(--tl-fill);
+    left: auto; right: 100%; margin-left: 0; margin-right: -1px;
+  }
+}

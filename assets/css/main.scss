@@ -36,6 +36,7 @@ $palette: (
   --btn-bg:       #{_palette(secondary)};
   --btn-bg-hover: #{_palette(primary)};
   --accent:       #{_palette(accent)};
+  --on-accent:    #1a1a1a;
   --accent-blue:  #{_palette(accent-blue)};
   --accent-green: #{_palette(accent-green)};
   --accent-red:   #{_palette(accent-red)};
@@ -110,6 +111,7 @@ $palette: (
 @import "imports/animations";
 @import "imports/palettes";
 @import "imports/banner";
+@import "imports/timeline";
 @import "imports/grid_feed";
 @import "imports/components";
 @import "imports/theme-toggle";
