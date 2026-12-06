@@ -2,8 +2,8 @@
  * Site Header
  */
 .site-header {
-  background: _palette(secondary);
-  color: #fff;
+  background: var(--secondary);
+  color: var(--on-dark);
   position: relative;
 }
 
@@ -53,14 +53,14 @@
 }
 
 .site-title {
-  color: #fff;
+  color: var(--on-dark);
   font-size: 1.66667rem;
   font-weight: bold;
   line-height: 1.2;
   margin: 0;
 
   a {
-    border-color: _palette(accent);
+    border-color: var(--accent);
     color: inherit;
   }
 }
@@ -72,7 +72,7 @@
 }
 
 .menu {
-  border-bottom: 1px dashed _palette(primary);
+  border-bottom: 1px dashed var(--primary);
   font-weight: bold;
   line-height: 1.5;
   list-style: none;
@@ -81,7 +81,7 @@
 }
 
 .menu-item {
-  border-top: 1px dashed _palette(primary);
+  border-top: 1px dashed var(--primary);
   padding: 0.5em 0;
 
   a {
@@ -93,7 +93,7 @@
 
 .menu-item a:hover,
 .current-menu-item a {
-  color: _palette(border);
+  color: var(--border);
 }
 
 .social-links {
@@ -116,7 +116,7 @@
       border: 0;
 
       &:hover {
-        color: _palette(border);
+        color: var(--border);
       }
     }
   }
@@ -125,7 +125,7 @@
     font-size: 18px;
 
     &:hover {
-      border-color: _palette(accent);
+      border-color: var(--accent);
     }
   }
 }
@@ -142,7 +142,7 @@
 }
 
 .home-link {
-  color: _palette(secondary);
+  color: var(--secondary);
   display: inline-block;
   font-size: 0.88889rem;
   font-weight: bold;
@@ -241,7 +241,7 @@
 
 @media only screen and (max-width: 800px) {
   .site-navigation {
-    background: _palette(secondary);
+    background: var(--secondary);
     box-sizing: border-box;
     height: 100vh;
     -webkit-overflow-scrolling: touch;

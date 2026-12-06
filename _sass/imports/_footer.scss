@@ -5,7 +5,7 @@
   -webkit-box-align: start;
   -ms-flex-align: start;
   align-items: flex-start;
-  border-top: 1px dashed _palette(border);
+  border-top: 1px dashed var(--border);
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;

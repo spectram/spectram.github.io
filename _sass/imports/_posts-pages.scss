@@ -22,13 +22,13 @@
     color: inherit;
 
     &:hover {
-      color: _palette(primary);
+      color: var(--primary);
     }
   }
 }
 
 .post-meta {
-  color: _palette(meta);
+  color: var(--meta);
   font-size: 0.88889rem;
 }
 
@@ -43,14 +43,14 @@
 }
 
 .post-subtitle {
-  color: _palette(secondary);
+  color: var(--secondary);
   font-size: 1.33333rem;
   line-height: 1.5;
   margin-bottom: 2.5rem;
 }
 
 .read-more-link {
-  color: _palette(secondary);
+  color: var(--secondary);
   display: inline-block;
   font-size: 0.88889rem;
   font-weight: bold;
@@ -67,7 +67,7 @@
 
 .post-feed {
   .post {
-    border-bottom: 1px dashed _palette(border);
+    border-bottom: 1px dashed var(--border);
     padding-bottom: 0.83333em;
 
     &:last-child {
@@ -130,7 +130,7 @@
 }
  
 .social-share-nav .share-btn h3{
-	color: #ffffff;
+	color: var(--on-dark);
 }
 
 ul.share-icons {
@@ -169,7 +169,7 @@ ul.share-icons li > * .label {
  
 .share-btn {
 	display: inline-block;
-	color: #ffffff;
+	color: var(--on-dark);
 	border: none;
 	border-radius: 4px;
 	box-shadow: 0 2px 0 0 rgba(0,0,0,0.2);
@@ -179,36 +179,36 @@ ul.share-icons li > * .label {
 }
  
 .share-btn:hover {
-	color: #ffffff !important;
+	color: var(--on-dark) !important;
 }
 
 .share-btn:active {
 	position: relative;
 	top: 2px;
 	box-shadow: none;
-	color: #e2e2e2;
+	color: var(--on-dark-pressed);
 	outline: none;
 }
 .share-btn .widget-social__link-icon {
 	margin: 0;
 }
  
-.share-btn.twitter     { background: #55acee; }
-.share-btn.google-plus { background: #dd4b39; }
-.share-btn.facebook    { background: #3B5998; }
-.share-btn.linkedin    { background: #4875B4; }
-.share-btn.stumbleupon { background: #EB4823; }
-.share-btn.pinterest   { background: #BD081C; }
-.share-btn.reddit      { background: #ff5700; }
-.share-btn.email       { background: #444444; }
-.share-btn.whatsapp    { background: #25d366; }
+.share-btn.twitter     { background: var(--share-twitter); }
+.share-btn.google-plus { background: var(--share-google-plus); }
+.share-btn.facebook    { background: var(--share-facebook); }
+.share-btn.linkedin    { background: var(--share-linkedin); }
+.share-btn.stumbleupon { background: var(--share-stumbleupon); }
+.share-btn.pinterest   { background: var(--share-pinterest); }
+.share-btn.reddit      { background: var(--share-reddit); }
+.share-btn.email       { background: var(--share-email); }
+.share-btn.whatsapp    { background: var(--share-whatsapp); }
 
 
-.share-btn.twitter:hover     { background: #4c9ad6; }
-.share-btn.google-plus:hover { background: #c64333; }
-.share-btn.facebook:hover    { background: #2f4779; }
-.share-btn.linkedin:hover    { background: #4069a2; }
-.share-btn.stumbleupon:hover { background: #d3401f; }
-.share-btn.pinterest:hover   { background: #AD0000; }
-.share-btn.reddit:hover      { background: #e54e00; }
-.share-btn.email:hover       { background: #363636; }
+.share-btn.twitter:hover     { background: var(--share-twitter-hover); }
+.share-btn.google-plus:hover { background: var(--share-google-plus-hover); }
+.share-btn.facebook:hover    { background: var(--share-facebook-hover); }
+.share-btn.linkedin:hover    { background: var(--share-linkedin-hover); }
+.share-btn.stumbleupon:hover { background: var(--share-stumbleupon-hover); }
+.share-btn.pinterest:hover   { background: var(--share-pinterest-hover); }
+.share-btn.reddit:hover      { background: var(--share-reddit-hover); }
+.share-btn.email:hover       { background: var(--share-email-hover); }

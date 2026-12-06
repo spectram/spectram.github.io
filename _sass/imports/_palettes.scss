@@ -7,7 +7,7 @@
   .site-title a,
   .site-title a:hover,
   .social-links .button-circle:hover {
-    border-color: _palette(accent-blue);
+    border-color: var(--accent-blue);
   }
 
   a:hover {
@@ -15,7 +15,7 @@
   }
 
   .button-circle {
-    border-color: _palette(meta);
+    border-color: var(--meta);
   }
 }
 
@@ -25,7 +25,7 @@
   .site-title a,
   .site-title a:hover,
   .social-links .button-circle:hover {
-    border-color: _palette(accent-green);
+    border-color: var(--accent-green);
   }
 
   a:hover {
@@ -33,7 +33,7 @@
   }
 
   .button-circle {
-    border-color: _palette(meta);
+    border-color: var(--meta);
   }
 }
 
@@ -43,7 +43,7 @@
   .site-title a,
   .site-title a:hover,
   .social-links .button-circle:hover {
-    border-color: _palette(accent-red);
+    border-color: var(--accent-red);
   }
 
   a:hover {
@@ -51,6 +51,6 @@
   }
 
   .button-circle {
-    border-color: _palette(meta);
+    border-color: var(--meta);
   }
 }

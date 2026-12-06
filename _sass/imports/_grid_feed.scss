@@ -3,8 +3,8 @@
  */
 
 .body-feed {
-  background: #001628;
-  color: #777;
+  background: var(--feed-bg);
+  color: var(--feed-text);
   padding: 4em;
   font-family: sans-serif;
   line-height: 1.15;
@@ -26,7 +26,6 @@ hr.image-feed { /*dummy content*/
 
 .page-feed {
   padding: 1em;
-  /*background: #cecece;*/
   max-width: 1100px;
 }
 
@@ -38,7 +37,7 @@ hr.image-feed { /*dummy content*/
 
 .article-feed {
   padding: 1em;
-  background: #fff;
+  background: var(--surface);
   box-shadow:
     0 5px 10px rgba(0, 0, 0, 0.1),
     0 20px 20px rgba(0, 0, 0, 0.05);
