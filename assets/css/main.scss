@@ -20,6 +20,47 @@ $palette: (
 );
 
 @import "imports/functions";
+
+// Colour tokens. Sass still computes the palette once, at build time, but every
+// stylesheet rule reads it through var(--token), so a browser can switch the
+// whole set at run time (dark mode). Raw colour values live only in this block.
+:root {
+  --primary:      #{_palette(primary)};
+  --secondary:    #{_palette(secondary)};
+  --meta:         #{_palette(meta)};
+  --border:       #{_palette(border)};
+  --bg:           #{_palette(bg)};
+  --accent:       #{_palette(accent)};
+  --accent-blue:  #{_palette(accent-blue)};
+  --accent-green: #{_palette(accent-green)};
+  --accent-red:   #{_palette(accent-red)};
+
+  --page-bg:      #fff;
+  --surface:      #fff;
+  --soft-bg:      #fafafa;
+  --on-dark:      #fff;
+  --on-dark-pressed: #e2e2e2;
+  --highlight:    #fff493;
+  --text-strong:  #333;
+  --text-mid:     #555;
+  --accent-strong: #0b6fb3;
+  --accent-tint:  #f3faff;
+  --sr-border:    #e3e3e3;
+  --sr-muted:     #666;
+  --feed-bg:      #001628;
+  --feed-text:    #777;
+
+  --share-twitter: #55acee;      --share-twitter-hover: #4c9ad6;
+  --share-google-plus: #dd4b39;  --share-google-plus-hover: #c64333;
+  --share-facebook: #3B5998;     --share-facebook-hover: #2f4779;
+  --share-linkedin: #4875B4;     --share-linkedin-hover: #4069a2;
+  --share-stumbleupon: #EB4823;  --share-stumbleupon-hover: #d3401f;
+  --share-pinterest: #BD081C;    --share-pinterest-hover: #AD0000;
+  --share-reddit: #ff5700;       --share-reddit-hover: #e54e00;
+  --share-email: #444444;        --share-email-hover: #363636;
+  --share-whatsapp: #25d366;
+}
+
 @import "imports/reset";
 @import "imports/general";
 @import "imports/icons";

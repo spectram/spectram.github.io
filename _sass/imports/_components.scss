@@ -1,16 +1,12 @@
 // Reusable blocks for the research-facing pages (home, publications, talks,
-// computing, contact). Plain colours only: no Sass colour functions.
+// computing, contact). Colours come from the custom properties in main.scss.
 
-$sr-accent: #1fa2ff;
-$sr-border: #e3e3e3;
-$sr-muted: #666;
-$sr-soft-bg: #fafafa;
 
 // One-line positioning statement under the page title.
 .sr-lead {
   font-size: 1.25em;
   line-height: 1.5;
-  color: #333;
+  color: var(--text-strong);
   margin: 0 0 1.4em;
   text-align: left;
 }
@@ -23,14 +19,14 @@ $sr-soft-bg: #fafafa;
   margin: 0 0 2em;
 }
 .sr-stat {
-  border: 1px solid $sr-border;
-  border-top: 4px solid $sr-accent;
+  border: 1px solid var(--sr-border);
+  border-top: 4px solid var(--accent-blue);
   border-radius: 8px;
   padding: 0.9em 1.1em;
-  background: $sr-soft-bg;
-  .num { display: block; font-size: 1.9em; font-weight: bold; color: $sr-accent; line-height: 1.1; }
+  background: var(--soft-bg);
+  .num { display: block; font-size: 1.9em; font-weight: bold; color: var(--accent-blue); line-height: 1.1; }
   .num a { border: 0; color: inherit; }
-  .lbl { display: block; font-size: 0.9em; color: #555; margin-top: 0.35em; line-height: 1.4; text-align: left; }
+  .lbl { display: block; font-size: 0.9em; color: var(--text-mid); margin-top: 0.35em; line-height: 1.4; text-align: left; }
 }
 
 // Cards (home pillars, computing sections).
@@ -42,18 +38,18 @@ $sr-soft-bg: #fafafa;
 }
 .sr-card {
   display: block;
-  border: 1px solid $sr-border;
+  border: 1px solid var(--sr-border);
   border-radius: 10px;
   padding: 1.1em 1.2em;
-  background: #fff;
+  background: var(--surface);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-  h4 { margin: 0 0 0.5em; font-size: 1.05em; color: #333; }
+  h4 { margin: 0 0 0.5em; font-size: 1.05em; color: var(--text-strong); }
   p { margin: 0 0 0.6em; font-size: 0.95em; line-height: 1.55; text-align: left; }
   p:last-child { margin-bottom: 0; }
 }
 
 // Small grey label (dates, venues, status).
-.sr-meta { font-size: 0.88em; color: $sr-muted; }
+.sr-meta { font-size: 0.88em; color: var(--sr-muted); }
 
 // Status pill for publications.
 .sr-pill {
@@ -62,9 +58,9 @@ $sr-soft-bg: #fafafa;
   line-height: 1.4;
   padding: 0.1em 0.6em;
   border-radius: 999px;
-  border: 1px solid $sr-accent;
-  color: #0b6fb3;
-  background: #f3faff;
+  border: 1px solid var(--accent-blue);
+  color: var(--accent-strong);
+  background: var(--accent-tint);
   margin-left: 0.3em;
   white-space: nowrap;
 }
@@ -75,14 +71,14 @@ $sr-soft-bg: #fafafa;
   margin: 0 0 2em;
   padding: 0;
   > li {
-    border-bottom: 1px dashed $sr-border;
+    border-bottom: 1px dashed var(--sr-border);
     padding: 0.9em 0;
     margin: 0;
     text-align: left;
   }
   > li:last-child { border-bottom: 0; }
-  .title { font-weight: bold; color: #333; }
-  .role { display: block; font-size: 0.9em; color: $sr-muted; margin-top: 0.3em; font-style: italic; }
+  .title { font-weight: bold; color: var(--text-strong); }
+  .role { display: block; font-size: 0.9em; color: var(--sr-muted); margin-top: 0.3em; font-style: italic; }
 }
 
 // Highlighted first-author paper: figure beside text, stacked on narrow screens.
@@ -91,7 +87,7 @@ $sr-soft-bg: #fafafa;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   gap: 1.3em;
   align-items: start;
-  border: 1px solid $sr-border;
+  border: 1px solid var(--sr-border);
   border-radius: 10px;
   padding: 1.1em;
   margin: 0 0 1.4em;
@@ -116,10 +112,10 @@ $sr-soft-bg: #fafafa;
   li {
     margin: 0;
     padding: 0.2em 0.7em;
-    border: 1px solid $sr-border;
+    border: 1px solid var(--sr-border);
     border-radius: 999px;
     font-size: 0.88em;
-    background: $sr-soft-bg;
+    background: var(--soft-bg);
   }
 }
 
