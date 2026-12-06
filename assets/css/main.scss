@@ -31,6 +31,7 @@ $palette: (
   --border:       #{_palette(border)};
   --bg:           #{_palette(bg)};
   --accent:       #{_palette(accent)};
+  --on-accent:    #1a1a1a;
   --accent-blue:  #{_palette(accent-blue)};
   --accent-green: #{_palette(accent-green)};
   --accent-red:   #{_palette(accent-red)};
@@ -73,3 +74,4 @@ $palette: (
 @import "imports/banner";
 @import "imports/grid_feed";
 @import "imports/components";
+@import "imports/timeline";

@@ -16,12 +16,22 @@ seo:
 img_path: images/updates-bg.jpg
 layout: page
 ---
-{% comment %}Entries live in _data/updates.yml (page order). Each is rendered as the same Markdown the page used to hold, so the HTML is unchanged.{% endcomment %}
-{% assign current_year = "" %}{% for e in site.data.updates %}{% if e.year != current_year %}{% assign current_year = e.year %}
-{% if e.rule %}--- 
-
-{% endif %}#### {{ e.year }}
-
-{% endif %}{% if e.highlight %}##### {% endif %}**{{ e.date_label }}**: {{ e.text }}
-
+{% comment %}Entries live in _data/updates.yml (page order). One ordered list per year; the timeline look is in _sass/imports/_timeline.scss.{% endcomment %}
+<div class="timeline">
+{% assign years = site.data.updates | group_by: "year" %}
+{% for y in years %}
+  <section class="tl-year" aria-labelledby="y-{{ forloop.index }}">
+    <h2 class="tl-year-title" id="y-{{ forloop.index }}"><span>{{ y.name }}</span></h2>
+    <ol class="tl-list">
+    {% for e in y.items %}
+      <li class="tl-item{% if e.highlight %} tl-item--highlight{% endif %}">
+        <div class="tl-card">
+          <span class="tl-date">{{ e.date_label }}</span>
+          <div class="tl-text">{{ e.text | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+        </div>
+      </li>
+    {% endfor %}
+    </ol>
+  </section>
 {% endfor %}
+</div>
