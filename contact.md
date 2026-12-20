@@ -51,7 +51,7 @@ layout: page
   </div>
 </div>
 
-##### [CV (updated on 23 Nov 2026): download as PDF](/ssankar_cv.pdf)
+##### [CV (updated on 9 Dec 2026): download as PDF](/ssankar_cv.pdf)
 
 <div class="cv-embed">
   <iframe src="/ssankar_cv.pdf" title="Sriram Sankar's CV" width="100%" height="900" style="border: none;">

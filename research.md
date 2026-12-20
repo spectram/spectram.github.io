@@ -64,6 +64,8 @@ Testing an accretion model against resolved HI first requires knowing how much o
 
 I then forward-modelled each galaxy into survey-matched HI cubes with PALS (PArticle-Linked Spectra), which traces every spectrum to its simulation particles and will be released as the open-source Python package `astropals`, and applied the standard peak-masking extraction (e.g. [Marasco et al. 2019](https://doi.org/10.1051/0004-6361/201936338)). After correcting for smeared disc emission, the extraction captures only 8% to 19% of the true anomalous-gas flux, 1% to 3% of the total HI. The shortfall depends on both the extraction method and the survey depth, so no single factor converts extracted emission into the underlying anomalous gas budget. Simulations and observations can therefore be compared only after the simulated galaxies pass through the same observing and extraction steps as the data (Sankar et al. 2026b, submitted to *MNRAS*).
 
+I am also part of *Dorcha agus Solas*, led by [Prof. Chris Power](https://doctorcbpower.github.io), whose zoom-in simulations hold the baryonic physics fixed while varying the dark-matter model.
+
 ---
 
 ### Observations: anomalous gas in interacting galaxies
