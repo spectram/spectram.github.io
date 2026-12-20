@@ -1,10 +1,13 @@
 # Talks and presentations rendered by talks.md (newest first).
 talks:
   - date: Nov 2026
-    type: Talk
+    type: Talk, honourable mention
     title: "Bridging simulations and HI observations at the disc-CGM interface"
     event: "IAU Early-Career Members conference: Synergies between Observational and Theoretical Astronomy (virtual)"
     event_url: https://sirrah.troja.mff.cuni.cz/~merc/iau_ecrwg_conference
+    links:
+      - label: Recording
+        url: https://youtu.be/yscAIx7-0q8?t=3247
   - date: Oct 2026
     type: Plenary talk
     title: "Hot accretion onto spiral galaxies: the origin of extended and warped HI discs"
@@ -33,6 +36,7 @@ talks:
     type: Talk
     title: "Tracing anomalous gas across phases, galaxies, and environments"
     event: Astronomical Society of Australia Hub Day
+    place: Perth
   - date: Jun 2024
     type: Talk
     title: "Tracing anomalous gas across phases, galaxies, and environments"

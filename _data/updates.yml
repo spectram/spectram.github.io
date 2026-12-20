@@ -11,7 +11,7 @@
   date_label: "19 Nov 2026"
   year: "2026"
   type: talk
-  text: "Talk \"Bridging simulations and HI observations at the disc-CGM interface\" at the [IAU Early-Career Members conference](https://sirrah.troja.mff.cuni.cz/~merc/iau_ecrwg_conference) *Synergies between Observational and Theoretical Astronomy: Results, Challenges and Future Prospects* (virtual)."
+  text: "Talk \"Bridging simulations and HI observations at the disc-CGM interface\" at the [IAU Early-Career Members conference](https://sirrah.troja.mff.cuni.cz/~merc/iau_ecrwg_conference) *Synergies between Observational and Theoretical Astronomy: Results, Challenges and Future Prospects* (virtual). Received an honourable mention ([recording](https://youtu.be/yscAIx7-0q8?t=3247))."
 - date: "2026-11"
   date_label: "Nov 2026"
   year: "2026"
@@ -142,7 +142,7 @@
   date_label: "26 Jun 2024"
   year: "2024"
   type: talk
-  text: "Talk \"Tracing anomalous gas across phases, galaxies, and environments\" at the Astronomical Society of Australia (ASA) Hub Day."
+  text: "Talk \"Tracing anomalous gas across phases, galaxies, and environments\" at the Astronomical Society of Australia (ASA) Hub Day, Perth."
 - date: "2024-06-02"
   date_label: "2 to 7 Jun 2024"
   year: "2024"
@@ -185,7 +185,7 @@
   year: "2023"
   type: proposal
   highlight: true
-  text: "MeerKAT open-time campaign \"MeerRings\" gets allocated 50 hours at priority B1."
+  text: "MeerKAT open-time campaign \"MeerRings\" gets allocated 55 hours at priority B1."
 - date: "2023-07-25"
   date_label: "25 Jul to 11 Sep 2023"
   year: "2023"

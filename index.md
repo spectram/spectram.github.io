@@ -48,7 +48,7 @@ layout: page
   </div>
   <div class="sr-card">
     <h4>Resolved HI observations</h4>
-    <p>PI and technical lead of MeerRings on MeerKAT, with over 90 hours of telescope time won as PI; HI kinematics and anomalous gas in interacting galaxies.</p>
+    <p>PI and technical lead of MeerRings on MeerKAT, with 70 hours of MeerKAT time won as PI; HI kinematics and anomalous gas in interacting galaxies.</p>
     <p><a href="/meerrings/">MeerRings</a></p>
   </div>
   <div class="sr-card">
