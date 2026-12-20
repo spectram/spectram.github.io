@@ -91,6 +91,11 @@ I keep my research reproducible by default: pipelines and analysis code live in 
 
 <div class="sr-cards">
   <div class="sr-card">
+    <h4>PALS</h4>
+    <p>PArticle-Linked Spectra, the forward model I built to turn simulated galaxies into synthetic HI cubes in which every spectrum is traced to its simulation particles. To be released as the open-source Python package <code>astropals</code>.</p>
+    <p><a href="/research/">Research</a></p>
+  </div>
+  <div class="sr-card">
     <h4>processMeerKAT</h4>
     <p>The IDIA MeerKAT calibration and imaging pipeline. I maintain a refactor that runs on Setonix at Pawsey.</p>
     <p><a href="https://github.com/spectram/pipelines">My fork</a> · <a href="https://github.com/idia-astro/pipelines">Upstream</a></p>
