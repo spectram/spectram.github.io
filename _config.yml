@@ -16,6 +16,10 @@ collections:
 
 defaults:
   - scope:
+      path: "arp271"   # a locked page: not in the sitemap. Take this out when it opens to everyone
+    values:
+      sitemap: false
+  - scope:
       path: ""
       type: "thoughts"
     values:
